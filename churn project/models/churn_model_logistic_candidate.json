@@ -1,0 +1,33 @@
+{
+    "model": "Logistic Regression",
+    "status": "candidate_not_production",
+    "threshold": 0.15,
+    "training_customers": 1127,
+    "validation_customers": 632,
+    "test_customers": 921,
+    "validation_f1_at_threshold": 0.35,
+    "validation_roc_auc": 0.7552825552825553,
+    "validation_pr_auc": 0.2799675022851466,
+    "validation_brier_score": 0.09917939286283191,
+    "test_roc_auc": 0.7891844003688369,
+    "test_pr_auc": 0.37955659585947066,
+    "test_brier_score": 0.11309156887975591,
+    "features": [
+        "plan_type",
+        "plan_tier",
+        "monthly_price",
+        "acquisition_channel",
+        "primary_device",
+        "age_group",
+        "total_workouts",
+        "avg_workouts",
+        "total_minutes",
+        "avg_minutes",
+        "total_classes",
+        "total_support_tickets",
+        "avg_support_tickets",
+        "has_missing_minutes",
+        "signup_month"
+    ],
+    "caveat": "Exploratory candidate. The cohorts have been examined before; not an untouched final benchmark. Verify feature availability at the intended prediction time before deployment."
+}
